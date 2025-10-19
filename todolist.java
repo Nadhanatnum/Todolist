@@ -41,7 +41,6 @@ public class todolist {
     }
 
     private static void markTaskComplete() {
-        // TODO Auto-generated method stub
         throw new UnsupportedOperationException("Unimplemented method 'markTaskComplete'");
     }
 
